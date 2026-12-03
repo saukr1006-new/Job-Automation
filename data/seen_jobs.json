@@ -19,10 +19,18 @@
     "041a5d09ab622913f7699781": {
       "company": "Stripe",
       "first_seen_at": "2026-12-02T11:04:42.248073+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 73,
       "title": "Backend Engineer, Internationalisation",
       "url": "https://stripe.com/jobs/search?gh_jid=8353516"
+    },
+    "05f61e72448d8b81f3c34763": {
+      "company": "Accenture",
+      "first_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "score": 74,
+      "title": "Senior Backend Developer-Java",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kochi/Senior-Backend-Developer-Java_R00356344"
     },
     "0662753cd19ecd22422f3689": {
       "company": "Mastercard",
@@ -219,7 +227,7 @@
     "137e4f087fe2df0fcb21074a": {
       "company": "Accenture",
       "first_seen_at": "2026-10-29T10:20:59.326959+00:00",
-      "last_seen_at": "2026-10-29T10:20:59.326959+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 94,
       "title": "Custom Software Engineer",
       "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Gurugram/Custom-Software-Engineer_ATCI-5452798-S2001054-1"
@@ -291,7 +299,7 @@
     "1cc166d43780f6cdbfc138e5": {
       "company": "Snowflake",
       "first_seen_at": "2026-12-02T11:04:42.248073+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 71,
       "title": "Software Engineer, Identity & Access Management",
       "url": "https://jobs.ashbyhq.com/snowflake/d699971b-0c25-48e4-8733-7e8bd2328536"
@@ -531,7 +539,7 @@
     "2d36d30a21b500709a27fb8e": {
       "company": "Databricks",
       "first_seen_at": "2026-08-05T11:38:12.925335+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 97,
       "title": "Software Engineer - Backend",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002"
@@ -707,7 +715,7 @@
     "3aa44c308490a8be166fd2ca": {
       "company": "Snowflake",
       "first_seen_at": "2026-12-01T21:50:56.593601+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 81,
       "title": "Software Engineer AI Team",
       "url": "https://jobs.ashbyhq.com/snowflake/9003f845-850a-4786-a422-ec9632fe0141"
@@ -723,7 +731,7 @@
     "3b9501140e292401c2483f43": {
       "company": "Stripe",
       "first_seen_at": "2026-12-02T11:04:42.248073+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 71,
       "title": "Security Engineer, ACE",
       "url": "https://stripe.com/jobs/search?gh_jid=8174984"
@@ -1019,7 +1027,7 @@
     "5738264751efc7dad7b18778": {
       "company": "Tower Research Capital",
       "first_seen_at": "2026-08-07T08:01:58.905049+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 94,
       "title": "Platform as a Service Engineer",
       "url": "https://www.tower-research.com/open-positions/?gh_jid=8036383"
@@ -1027,7 +1035,7 @@
     "5742eb5a39d9177fb7339d22": {
       "company": "Stripe",
       "first_seen_at": "2026-10-27T09:17:04.056063+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 88,
       "title": "Software Engineer, Metronome Infrastructure",
       "url": "https://stripe.com/jobs/search?gh_jid=8231439"
@@ -1192,6 +1200,14 @@
       "title": "Software Engineering MTS",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR363690-1"
     },
+    "613da8bdfc930955c861eb0f": {
+      "company": "Accenture",
+      "first_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "score": 74,
+      "title": "Sr.Backend Developer - Java",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kochi/SrBackend-Developer---Java_R00357532"
+    },
     "628458eb8119d27fd437c46e": {
       "company": "Mastercard",
       "first_seen_at": "2026-07-09T09:32:00.467341+00:00",
@@ -1256,6 +1272,14 @@
       "title": "Software Engineer- AI Engineer-Google ADK/Langchain",
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/AI-Engineer_R-542087"
     },
+    "67abd182afcabd74c12ce745": {
+      "company": "Spotify",
+      "first_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "score": 73,
+      "title": "Backend Engineer - Platform Security",
+      "url": "https://jobs.lever.co/spotify/71eb64a0-ce99-4166-8462-bad3901a967c"
+    },
     "6952f6aae2f0d8c3df15796a": {
       "company": "Accenture",
       "first_seen_at": "2026-07-20T12:06:51.002073+00:00",
@@ -1275,7 +1299,7 @@
     "69e4971385ac8b1218366dfc": {
       "company": "Stripe",
       "first_seen_at": "2026-09-10T08:21:30.536473+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 104,
       "title": "Security Engineer",
       "url": "https://stripe.com/jobs/search?gh_jid=8174965"
@@ -1560,6 +1584,14 @@
       "title": "Senior Software Engineer - Java Full Stack",
       "url": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer---Java-Full-Stack_R-576842"
     },
+    "84ce6c32393fe5a5adbed80c": {
+      "company": "Accenture",
+      "first_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "score": 74,
+      "title": "Backend Developer - Java 2",
+      "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kochi/Backend-Developer---Java-2_R00357530"
+    },
     "85fe2b179b2ab761572a3404": {
       "company": "Accenture",
       "first_seen_at": "2026-07-08T18:05:23.919871+00:00",
@@ -1755,7 +1787,7 @@
     "937e367aa594cfe65ecea947": {
       "company": "Databricks",
       "first_seen_at": "2026-07-07T19:19:59.096564+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 107,
       "title": "Senior Software Engineer - Backend",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002"
@@ -2067,7 +2099,7 @@
     "b137eb866645a6c520322a32": {
       "company": "Spotify",
       "first_seen_at": "2026-12-02T11:04:42.248073+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 81,
       "title": "Backend Engineer - Subscriptions",
       "url": "https://jobs.lever.co/spotify/bcd66391-12eb-4b15-b938-2b5b844e4f2b"
@@ -2099,7 +2131,7 @@
     "b26228f5b2995fa889abca06": {
       "company": "Rubrik",
       "first_seen_at": "2026-12-02T11:04:42.248073+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 78,
       "title": "Database Reliability Engineer",
       "url": "https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018"
@@ -2163,7 +2195,7 @@
     "b8acf624acae7adf9e24fbf7": {
       "company": "Rubrik",
       "first_seen_at": "2026-11-18T20:48:08.528994+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 82,
       "title": "Software Engineer - Cloud Native Protection",
       "url": "https://www.rubrik.com/company/careers/departments/job.8327940?gh_jid=8327940"
@@ -2347,7 +2379,7 @@
     "c55126b54adcfe7125e6ffe8": {
       "company": "Snowflake",
       "first_seen_at": "2026-11-30T14:14:47.434531+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 81,
       "title": "Software Engineer - Java Platform",
       "url": "https://jobs.ashbyhq.com/snowflake/23c94498-23c8-4d6e-a1d8-4355bf605663"
@@ -2467,7 +2499,7 @@
     "cf4156dbce3805254c419cf9": {
       "company": "Spotify",
       "first_seen_at": "2026-10-27T09:17:04.056063+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 89,
       "title": "Backend Engineer - Data Platform",
       "url": "https://jobs.lever.co/spotify/186b763a-2a61-4563-8813-ff6b40c9c8a7"
@@ -2563,7 +2595,7 @@
     "dae53b65d5af1a6c0fa2ddf0": {
       "company": "Tower Research Capital",
       "first_seen_at": "2026-09-17T08:51:50.518353+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 123,
       "title": "Senior Data Analyst",
       "url": "https://www.tower-research.com/open-positions/?gh_jid=8167228"
@@ -2579,7 +2611,7 @@
     "db8a6354000d3fac4ba810cc": {
       "company": "Stripe",
       "first_seen_at": "2026-12-02T11:04:42.248073+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 74,
       "title": "Risk Operations Analyst - Restricted Business Operations",
       "url": "https://stripe.com/jobs/search?gh_jid=8175824"
@@ -2747,7 +2779,7 @@
     "e4341d417a17b719174d02b7": {
       "company": "Spotify",
       "first_seen_at": "2026-11-19T20:53:52.949094+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 89,
       "title": "Backend Engineer - Data Infrastructure",
       "url": "https://jobs.lever.co/spotify/ced2c220-6b5c-4e74-8e06-37d50985097c"
@@ -2915,10 +2947,18 @@
     "f1df25bd4f4df49290cc12a0": {
       "company": "Databricks",
       "first_seen_at": "2026-11-18T20:48:08.528994+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 81,
       "title": "Software Engineer - Distributed Data Systems",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8012691002"
+    },
+    "f24d309a5e8f1d813382442d": {
+      "company": "Accenture",
+      "first_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
+      "score": 70,
+      "title": "Custom Software Engineer",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5475091-S2002472-1"
     },
     "f2a543f39a08266be70aa20b": {
       "company": "Wells Fargo",
@@ -3003,7 +3043,7 @@
     "f9e73b078ee3ccc5fc84f1c2": {
       "company": "Spotify",
       "first_seen_at": "2026-12-02T11:04:42.248073+00:00",
-      "last_seen_at": "2026-12-02T11:04:42.248073+00:00",
+      "last_seen_at": "2026-12-03T02:56:33.850374+00:00",
       "score": 77,
       "title": "Backend Engineer - Data Platform",
       "url": "https://jobs.lever.co/spotify/926149ab-6999-4058-b35d-41e302b70e05"
