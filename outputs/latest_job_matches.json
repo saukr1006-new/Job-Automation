@@ -1,112 +1,140 @@
 [
   {
-    "company": "Accenture",
-    "description_preview": "",
+    "company": "Databricks",
+    "description_preview": "P-1299 Databricks is radically simplifying the entire data lifecycle, from ingestion to generative AI and everything in-between. We\u2019re doing it cross-cloud with a unified platform, currently serving over 10k customers, processing exabytes of data/day on 15+ million VMs, and...",
     "experience_requirements": [],
-    "id": "84ce6c32393fe5a5adbed80c",
-    "location": "",
-    "penalties": [],
-    "posted_at": "Posted 30+ Days Ago",
-    "reasons": [
-      "title:backend",
-      "title:java",
-      "java_spring_backend:java",
-      "watchlist:Accenture"
-    ],
-    "score": 74,
-    "source": "workday",
-    "source_company": "Accenture",
-    "title": "Backend Developer - Java 2",
-    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kochi/Backend-Developer---Java-2_R00357530"
-  },
-  {
-    "company": "Accenture",
-    "description_preview": "",
-    "experience_requirements": [],
-    "id": "05f61e72448d8b81f3c34763",
-    "location": "",
-    "penalties": [],
-    "posted_at": "Posted 6 Days Ago",
-    "reasons": [
-      "title:backend",
-      "title:java",
-      "java_spring_backend:java",
-      "watchlist:Accenture"
-    ],
-    "score": 74,
-    "source": "workday",
-    "source_company": "Accenture",
-    "title": "Senior Backend Developer-Java",
-    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kochi/Senior-Backend-Developer-Java_R00356344"
-  },
-  {
-    "company": "Accenture",
-    "description_preview": "",
-    "experience_requirements": [],
-    "id": "613da8bdfc930955c861eb0f",
-    "location": "",
-    "penalties": [],
-    "posted_at": "Posted 30+ Days Ago",
-    "reasons": [
-      "title:backend",
-      "title:java",
-      "java_spring_backend:java",
-      "watchlist:Accenture"
-    ],
-    "score": 74,
-    "source": "workday",
-    "source_company": "Accenture",
-    "title": "Sr.Backend Developer - Java",
-    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kochi/SrBackend-Developer---Java_R00357532"
-  },
-  {
-    "company": "Spotify",
-    "description_preview": "The Platform team creates the technology that enables Spotify to learn quickly and scale easily, enabling rapid growth in our users and our business around the globe. Spanning many disciplines, we work to make the business work; creating the infrastructure, tooling,...",
-    "experience_requirements": [],
-    "id": "67abd182afcabd74c12ce745",
-    "location": "London",
+    "id": "d4a0f0b4e5ccb06f82def163",
+    "location": "Mountain View, California; San Francisco, California",
     "penalties": [
       "non_target_location"
     ],
     "posted_at": "",
     "reasons": [
-      "title:backend",
-      "title:platform",
-      "java_spring_backend:java",
-      "distributed_systems:scalable, system design",
-      "watchlist:Spotify"
+      "distributed_systems:distributed systems",
+      "ai_backend:generative ai, ai platform",
+      "search_recommendations:vector",
+      "databases:database",
+      "payments_fintech:transaction",
+      "watchlist:Databricks"
     ],
-    "score": 73,
-    "source": "lever",
-    "source_company": "Spotify",
-    "title": "Backend Engineer - Platform Security",
-    "url": "https://jobs.lever.co/spotify/71eb64a0-ce99-4166-8462-bad3901a967c"
+    "score": 67,
+    "source": "greenhouse",
+    "source_company": "Databricks",
+    "title": "Systems PhD - Software Engineer",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482037002"
   },
   {
-    "company": "Accenture",
-    "description_preview": "Project Role : Custom Software Engineer Project Role Description : Design, build and configure applications to meet business process and application requirements. Must have skills : Apache Kafka Good to have skills : NA Minimum 3 year(s) of experience is required Educational...",
+    "company": "Databricks",
+    "description_preview": "P-1299 Databricks is radically simplifying the entire data lifecycle, from ingestion to generative AI and everything in-between. We\u2019re doing it cross-cloud with a unified platform, currently serving over 10k customers, processing exabytes of data/day on 15+ million VMs, and...",
+    "experience_requirements": [],
+    "id": "69d1ed9df128be2e4eb231c4",
+    "location": "Bellevue, Washington; Seattle, Washington",
+    "penalties": [
+      "non_target_location"
+    ],
+    "posted_at": "",
+    "reasons": [
+      "distributed_systems:distributed systems",
+      "ai_backend:generative ai, ai platform",
+      "search_recommendations:vector",
+      "databases:database",
+      "payments_fintech:transaction",
+      "watchlist:Databricks"
+    ],
+    "score": 67,
+    "source": "greenhouse",
+    "source_company": "Databricks",
+    "title": "Systems PhD - Software Engineer",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002"
+  },
+  {
+    "company": "Snowflake",
+    "description_preview": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don\u2019t just use tools; you possess an innate curiosity, treating AI as...",
+    "experience_requirements": [
+      {
+        "max": null,
+        "min": 2,
+        "text": "while helping raise the engineering bar across the team. our ideal candidate will have: - 2+ years of experience building production software in backend, infrastructure, or distributed sys"
+      }
+    ],
+    "id": "42dfcc9c7da31367cb8391fd",
+    "location": "US-CA-Menlo Park",
+    "penalties": [
+      "junior_experience:2+ years",
+      "non_target_location"
+    ],
+    "posted_at": "",
+    "reasons": [
+      "java_spring_backend:java",
+      "distributed_systems:distributed systems",
+      "streaming_and_async:asynchronous",
+      "databases:postgresql, postgres, database",
+      "observability_cloud:observability",
+      "watchlist:Snowflake"
+    ],
+    "score": 63,
+    "source": "ashby",
+    "source_company": "Snowflake",
+    "title": "Software Engineer - Postgres",
+    "url": "https://jobs.ashbyhq.com/snowflake/6e96b818-2350-4601-8bdd-7ddd6c4a5f6d"
+  },
+  {
+    "company": "Rubrik",
+    "description_preview": "About Team Rubrik Atlas is the core data path for all Rubrik products, whether in the data center, at the edge, or in the cloud. It is a distributed, scale-out, fault tolerant, performant, deduplicated user-space filesystem that uniquely combines block device (ext4/NFS/SMB)...",
     "experience_requirements": [
       {
         "max": null,
         "min": 3,
-        "text": "performance tuning of kafka clusters. additional information: - the candidate should have minimum 3 years of experience in apache kafka. - this position is based at our hyderabad office. - a 15 y"
+        "text": "we looking for?&nbsp; bachelor\u2019s and/or master\u2019s degree in computer science or equivalent 3+ years of experience in distributed file system strong fundamentals in distributed systems desig"
       }
     ],
-    "id": "f24d309a5e8f1d813382442d",
-    "location": "Hyderabad",
-    "penalties": [],
-    "posted_at": "Posted 30+ Days Ago",
+    "id": "87710ab8a319858caa90cb48",
+    "location": "Palo Alto, CA",
+    "penalties": [
+      "non_target_location"
+    ],
+    "posted_at": "",
     "reasons": [
       "experience-fit:3+ years",
-      "distributed_systems:distributed systems, microservices",
-      "streaming_and_async:kafka, streaming",
-      "watchlist:Accenture",
+      "title:distributed",
+      "distributed_systems:distributed systems",
+      "streaming_and_async:asynchronous",
+      "observability_cloud:kubernetes",
+      "watchlist:Rubrik"
+    ],
+    "score": 61,
+    "source": "greenhouse",
+    "source_company": "Rubrik",
+    "title": "Software Engineer, Atlas Distributed Systems",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8122613?gh_jid=8122613"
+  },
+  {
+    "company": "Tower Research Capital",
+    "description_preview": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track record of innovation and a reputation for discovering unique market opportunities....",
+    "experience_requirements": [
+      {
+        "max": 6,
+        "min": 2,
+        "text": "ensuring their integration into testing and deployment processes qualifications at least 2\u20136 years of experience working in a fast-paced, global team environment, including diagnosing, tro"
+      }
+    ],
+    "id": "02d3f291074a383d6b338dbe",
+    "location": "Gurgaon",
+    "penalties": [
+      "junior_experience:2+ years"
+    ],
+    "posted_at": "",
+    "reasons": [
+      "java_spring_backend:java",
+      "search_recommendations:elasticsearch",
+      "databases:postgresql, mongodb, sql",
+      "watchlist:Tower Research Capital",
       "location-match"
     ],
-    "score": 70,
-    "source": "workday",
-    "source_company": "Accenture",
-    "title": "Custom Software Engineer",
-    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Hyderabad/Custom-Software-Engineer_ATCI-5475091-S2002472-1"
+    "score": 60,
+    "source": "greenhouse",
+    "source_company": "Tower Research Capital",
+    "title": "Reliability Engineer II",
+    "url": "https://www.tower-research.com/open-positions/?gh_jid=8312239"
   }
 ]
