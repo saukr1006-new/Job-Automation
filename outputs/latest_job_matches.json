@@ -1,140 +1,43 @@
 [
   {
-    "company": "Databricks",
-    "description_preview": "P-1299 Databricks is radically simplifying the entire data lifecycle, from ingestion to generative AI and everything in-between. We\u2019re doing it cross-cloud with a unified platform, currently serving over 10k customers, processing exabytes of data/day on 15+ million VMs, and...",
+    "company": "Visa",
+    "description_preview": "",
     "experience_requirements": [],
-    "id": "d4a0f0b4e5ccb06f82def163",
-    "location": "Mountain View, California; San Francisco, California",
-    "penalties": [
-      "non_target_location"
-    ],
-    "posted_at": "",
+    "id": "1a7d428a5716afdcd4c17cae",
+    "location": "IN - Bengaluru, India",
+    "penalties": [],
+    "posted_at": "Posted Today",
     "reasons": [
-      "distributed_systems:distributed systems",
-      "ai_backend:generative ai, ai platform",
-      "search_recommendations:vector",
-      "databases:database",
-      "payments_fintech:transaction",
-      "watchlist:Databricks"
-    ],
-    "score": 67,
-    "source": "greenhouse",
-    "source_company": "Databricks",
-    "title": "Systems PhD - Software Engineer",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482037002"
-  },
-  {
-    "company": "Databricks",
-    "description_preview": "P-1299 Databricks is radically simplifying the entire data lifecycle, from ingestion to generative AI and everything in-between. We\u2019re doing it cross-cloud with a unified platform, currently serving over 10k customers, processing exabytes of data/day on 15+ million VMs, and...",
-    "experience_requirements": [],
-    "id": "69d1ed9df128be2e4eb231c4",
-    "location": "Bellevue, Washington; Seattle, Washington",
-    "penalties": [
-      "non_target_location"
-    ],
-    "posted_at": "",
-    "reasons": [
-      "distributed_systems:distributed systems",
-      "ai_backend:generative ai, ai platform",
-      "search_recommendations:vector",
-      "databases:database",
-      "payments_fintech:transaction",
-      "watchlist:Databricks"
-    ],
-    "score": 67,
-    "source": "greenhouse",
-    "source_company": "Databricks",
-    "title": "Systems PhD - Software Engineer",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002"
-  },
-  {
-    "company": "Snowflake",
-    "description_preview": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don\u2019t just use tools; you possess an innate curiosity, treating AI as...",
-    "experience_requirements": [
-      {
-        "max": null,
-        "min": 2,
-        "text": "while helping raise the engineering bar across the team. our ideal candidate will have: - 2+ years of experience building production software in backend, infrastructure, or distributed sys"
-      }
-    ],
-    "id": "42dfcc9c7da31367cb8391fd",
-    "location": "US-CA-Menlo Park",
-    "penalties": [
-      "junior_experience:2+ years",
-      "non_target_location"
-    ],
-    "posted_at": "",
-    "reasons": [
+      "title:java",
       "java_spring_backend:java",
-      "distributed_systems:distributed systems",
-      "streaming_and_async:asynchronous",
-      "databases:postgresql, postgres, database",
-      "observability_cloud:observability",
-      "watchlist:Snowflake"
-    ],
-    "score": 63,
-    "source": "ashby",
-    "source_company": "Snowflake",
-    "title": "Software Engineer - Postgres",
-    "url": "https://jobs.ashbyhq.com/snowflake/6e96b818-2350-4601-8bdd-7ddd6c4a5f6d"
-  },
-  {
-    "company": "Rubrik",
-    "description_preview": "About Team Rubrik Atlas is the core data path for all Rubrik products, whether in the data center, at the edge, or in the cloud. It is a distributed, scale-out, fault tolerant, performant, deduplicated user-space filesystem that uniquely combines block device (ext4/NFS/SMB)...",
-    "experience_requirements": [
-      {
-        "max": null,
-        "min": 3,
-        "text": "we looking for?&nbsp; bachelor\u2019s and/or master\u2019s degree in computer science or equivalent 3+ years of experience in distributed file system strong fundamentals in distributed systems desig"
-      }
-    ],
-    "id": "87710ab8a319858caa90cb48",
-    "location": "Palo Alto, CA",
-    "penalties": [
-      "non_target_location"
-    ],
-    "posted_at": "",
-    "reasons": [
-      "experience-fit:3+ years",
-      "title:distributed",
-      "distributed_systems:distributed systems",
-      "streaming_and_async:asynchronous",
-      "observability_cloud:kubernetes",
-      "watchlist:Rubrik"
-    ],
-    "score": 61,
-    "source": "greenhouse",
-    "source_company": "Rubrik",
-    "title": "Software Engineer, Atlas Distributed Systems",
-    "url": "https://www.rubrik.com/company/careers/departments/job.8122613?gh_jid=8122613"
-  },
-  {
-    "company": "Tower Research Capital",
-    "description_preview": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track record of innovation and a reputation for discovering unique market opportunities....",
-    "experience_requirements": [
-      {
-        "max": 6,
-        "min": 2,
-        "text": "ensuring their integration into testing and deployment processes qualifications at least 2\u20136 years of experience working in a fast-paced, global team environment, including diagnosing, tro"
-      }
-    ],
-    "id": "02d3f291074a383d6b338dbe",
-    "location": "Gurgaon",
-    "penalties": [
-      "junior_experience:2+ years"
-    ],
-    "posted_at": "",
-    "reasons": [
-      "java_spring_backend:java",
-      "search_recommendations:elasticsearch",
-      "databases:postgresql, mongodb, sql",
-      "watchlist:Tower Research Capital",
+      "ai_backend:genai",
+      "watchlist:Visa",
       "location-match"
     ],
-    "score": 60,
-    "source": "greenhouse",
-    "source_company": "Tower Research Capital",
-    "title": "Reliability Engineer II",
-    "url": "https://www.tower-research.com/open-positions/?gh_jid=8312239"
+    "score": 82,
+    "source": "workday",
+    "source_company": "Visa",
+    "title": "SW Engineer (6 to 24 months, Java, GenAI)",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer--6-to-24-months--Java--GenAI-_REF090927W"
+  },
+  {
+    "company": "Adobe",
+    "description_preview": "",
+    "experience_requirements": [],
+    "id": "ea92c2337f88de44aa34fd39",
+    "location": "Noida",
+    "penalties": [],
+    "posted_at": "Posted 10 Days Ago",
+    "reasons": [
+      "title:java",
+      "java_spring_backend:java",
+      "watchlist:Adobe",
+      "location-match"
+    ],
+    "score": 64,
+    "source": "workday",
+    "source_company": "Adobe",
+    "title": "Computer Scientist- I (Java)",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Computer-Scientist--I--Java-_R173771"
   }
 ]
