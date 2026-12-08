@@ -1,42 +1,41 @@
 # Latest Job Matches
 
-Generated: 2026-12-08 02:26:14 
+Generated: 2026-12-08 14:48:05 
 Mode: new jobs only
 Discovered direct ATS sources: 21
 Matches: 2
 
 ## Source Warnings
 
-- 11 skipped request(s): accenture.wd103.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
-- 8 skipped request(s): adobe.wd5.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
-- 8 skipped request(s): browserstack.wd3.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
-- 8 skipped request(s): cisco.wd5.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
-- 8 skipped request(s): intel.wd1.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
+- 12 skipped request(s): intel.wd1.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
+- 11 skipped request(s): cisco.wd5.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
+- 10 skipped request(s): adobe.wd5.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
+- 10 skipped request(s): visa.wd5.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
+- 8 skipped request(s): accenture.wd103.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
 - 8 skipped request(s): mastercard.wd1.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
 - 8 skipped request(s): nvidia.wd5.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
 - 8 skipped request(s): paypal.wd1.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
-- 8 skipped request(s): visa.wd5.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
 - 8 skipped request(s): wf.wd1.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
+- 7 skipped request(s): browserstack.wd3.myworkdayjobs.com: HTTPError: HTTP Error 429: Too Many Requests
 
-## 1. Software Engineer - Cortex Tools
+## 1. Forward Deployed Engineer
 
-- Company: Snowflake
-- Score: 89
-- Location: US-CA-Menlo Park
-- Source: ashby
-- Apply: https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83
-- Reasons: experience-fit:3+ years, java_spring_backend:java, distributed_systems:distributed systems, ai_backend:mcp, databases:postgresql, mongodb, observability_cloud:kubernetes, observability
-- Penalties: non_target_location
-- Experience signal: 3+ years
-- Preview: At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don’t just use tools; you possess an innate curiosity, treating AI as...
+- Company: Databricks
+- Score: 59
+- Location: Remote - Brazil; Sao Paulo, Brazil
+- Source: greenhouse
+- Apply: https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002
+- Reasons: java_spring_backend:java, distributed_systems:scalable, ai_backend:ai platform, databases:sql, watchlist:Databricks, location-match
+- Penalties: non_engineering:sales
+- Preview: CSQ128R152 About the Team The Forward Deployed Engineering (FDE) team is a highly specialized, customer-facing software engineering team at Databricks. We work with Databricks most strategic customers to design, build, and productionize first-of-their-kind data and AI...
 
-## 2. Backend Engineer - Music
+## 2. Data Scientist III
 
-- Company: Spotify
-- Score: 71
-- Location: New York, NY
+- Company: Meesho
+- Score: 56
+- Location: Bangalore, Karnataka
 - Source: lever
-- Apply: https://jobs.lever.co/spotify/65d6caca-6d7c-4049-8256-a128e0e7249e
-- Reasons: title:backend, java_spring_backend:java, jvm, distributed_systems:scalable, system design, databases:data pipeline, watchlist:Spotify
-- Penalties: non_target_location
-- Preview: The Music Mission team owns Spotify's end to end proposition for music creators and the experiences they create for fans. The organization is dedicated to building tools and services to enable creation, promotion, expression, and monetization at scale. Our team makes music...
+- Apply: https://jobs.lever.co/meesho/489fe662-5d28-4305-953e-91ee21e8538c
+- Reasons: experience-fit:4+ years, search_recommendations:personalization, databases:sql, watchlist:Meesho, location-match
+- Experience signal: 4-7 years
+- Preview: About the Team Our Data Science team is the Avengers to Meesho’s S.H.I.E.L.D 🛡️. And why not? We are the ones who assemble during the toughest challenges and devise creative solutions, building intelligent systems for millions of our users looking at a thousand different...
