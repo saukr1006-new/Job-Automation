@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "company": "Snowflake",
+    "description_preview": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don\u2019t just use tools; you possess an innate curiosity, treating AI as...",
+    "experience_requirements": [
+      {
+        "max": null,
+        "min": 3,
+        "text": "oning, documentation, and operational readiness. our ideal software engineer will have: - 3+ years of industry experience building production software, distributed systems, or developer pl"
+      }
+    ],
+    "id": "81cdd3819872d0c6d0ad647e",
+    "location": "US-CA-Menlo Park",
+    "penalties": [
+      "non_target_location"
+    ],
+    "posted_at": "",
+    "reasons": [
+      "experience-fit:3+ years",
+      "java_spring_backend:java",
+      "distributed_systems:distributed systems",
+      "ai_backend:mcp",
+      "databases:postgresql, mongodb",
+      "observability_cloud:kubernetes, observability"
+    ],
+    "score": 89,
+    "source": "ashby",
+    "source_company": "Snowflake",
+    "title": "Software Engineer - Cortex Tools",
+    "url": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83"
+  },
+  {
+    "company": "Spotify",
+    "description_preview": "The Music Mission team owns Spotify's end to end proposition for music creators and the experiences they create for fans. The organization is dedicated to building tools and services to enable creation, promotion, expression, and monetization at scale. Our team makes music...",
+    "experience_requirements": [],
+    "id": "e01de02c4b93bf52b49e9788",
+    "location": "New York, NY",
+    "penalties": [
+      "non_target_location"
+    ],
+    "posted_at": "",
+    "reasons": [
+      "title:backend",
+      "java_spring_backend:java, jvm",
+      "distributed_systems:scalable, system design",
+      "databases:data pipeline",
+      "watchlist:Spotify"
+    ],
+    "score": 71,
+    "source": "lever",
+    "source_company": "Spotify",
+    "title": "Backend Engineer - Music",
+    "url": "https://jobs.lever.co/spotify/65d6caca-6d7c-4049-8256-a128e0e7249e"
+  }
+]
