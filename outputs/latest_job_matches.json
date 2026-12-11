@@ -1,109 +1,65 @@
 [
   {
-    "company": "Mastercard",
-    "description_preview": "Our Purpose Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions...",
-    "experience_requirements": [],
-    "id": "12b99a693e7e96ceb0083bd0",
-    "location": "Vadodara, India",
-    "penalties": [],
-    "posted_at": "Posted 2 Days Ago",
-    "reasons": [
-      "java_spring_backend:java, spring boot, spring",
-      "distributed_systems:microservices",
-      "streaming_and_async:kafka",
-      "databases:postgres, sql",
-      "observability_cloud:jenkins",
-      "payments_fintech:payment, payments"
+    "company": "Stripe",
+    "description_preview": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies from the world\u2019s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our...",
+    "experience_requirements": [
+      {
+        "max": null,
+        "min": 3,
+        "text": "apply. the preferred qualifications are a bonus, not a requirement. minimum requirements 3+ years of professional software-development experience, including meaningful experience building"
+      }
     ],
-    "score": 124,
-    "source": "workday",
-    "source_company": "Mastercard",
-    "title": "Senior Software Engineer-1",
-    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Vadodara-India/Senior-Software-Engineer-1_R-292980-1"
-  },
-  {
-    "company": "Mastercard",
-    "description_preview": "",
-    "experience_requirements": [],
-    "id": "40c661364edd28f7a3c45e2c",
-    "location": "Pune, India",
-    "penalties": [],
-    "posted_at": "Posted 30+ Days Ago",
-    "reasons": [
-      "title:backend",
-      "title:java",
-      "java_spring_backend:java",
-      "watchlist:Mastercard",
-      "location-match"
-    ],
-    "score": 82,
-    "source": "workday",
-    "source_company": "Mastercard",
-    "title": "Senior Software Engineer (Java Backend Developer)",
-    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Software-Engineer--Java-Backend-Developer-_R-274175"
-  },
-  {
-    "company": "Wells Fargo",
-    "description_preview": "",
-    "experience_requirements": [],
-    "id": "ab22e92399bfad27d7faf27d",
-    "location": "Bengaluru, India",
+    "id": "7cca34e8c00ec367e4fcced8",
+    "location": "Seattle, WA; San Francisco, CA; New York City, NY",
     "penalties": [
-      "title:full stack"
+      "non_target_location"
     ],
-    "posted_at": "Posted Today",
+    "posted_at": "",
     "reasons": [
-      "title:java",
-      "title:ai",
+      "experience-fit:3+ years",
       "java_spring_backend:java",
-      "ai_backend:genai",
-      "watchlist:Wells Fargo",
-      "location-match"
+      "distributed_systems:scalable",
+      "observability_cloud:observability",
+      "payments_fintech:payments, fintech",
+      "watchlist:Stripe"
     ],
-    "score": 80,
-    "source": "workday",
-    "source_company": "Wells Fargo",
-    "title": "Senior Software Engineer - Full Stack (Java/.NET) + AI/GenAI/Agentic AI",
-    "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer---Full-Stack--Java-NET----AI-GenAI-Agentic-AI_R-589928"
+    "score": 69,
+    "source": "greenhouse",
+    "source_company": "Stripe",
+    "title": "Android Engineer, Identity",
+    "url": "https://stripe.com/jobs/search?gh_jid=8311069"
   },
   {
-    "company": "Wells Fargo",
-    "description_preview": "",
-    "experience_requirements": [],
-    "id": "589828222af0881fb31f8746",
-    "location": "Bengaluru, India",
+    "company": "Stripe",
+    "description_preview": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world's largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our...",
+    "experience_requirements": [
+      {
+        "max": 6,
+        "min": 4,
+        "text": "counting . the ideal candidate holds a chartered accountant (ca) qualification, possesses 4\u20136 years of progressive accounting experience , and brings a modern, tech-enabled mindset\u2014specific"
+      },
+      {
+        "max": 6,
+        "min": 4,
+        "text": "ountant (ca) or equivalent professional accounting designation is mandatory . experience: 4 to 6 years of post-qualification core corporate accounting experience, with strong hands-on expertis"
+      }
+    ],
+    "id": "111703f0e8f8679912fa5bc1",
+    "location": "Bengaluru",
     "penalties": [],
-    "posted_at": "Posted 6 Days Ago",
+    "posted_at": "",
     "reasons": [
-      "title:java",
-      "java_spring_backend:java",
-      "watchlist:Wells Fargo",
+      "experience-fit:4+ years",
+      "ai_backend:generative ai",
+      "databases:sql",
+      "payments_fintech:payments, ledger",
+      "watchlist:Stripe",
       "location-match"
     ],
-    "score": 64,
-    "source": "workday",
-    "source_company": "Wells Fargo",
-    "title": "Senior Software Engineer - Java Developer - Spark",
-    "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer---Java-Developer---Spark_R-569017"
-  },
-  {
-    "company": "Wells Fargo",
-    "description_preview": "",
-    "experience_requirements": [],
-    "id": "3e45fa00c8aac5d48aec9569",
-    "location": "Hyderabad, India",
-    "penalties": [],
-    "posted_at": "Posted 30+ Days Ago",
-    "reasons": [
-      "title:java",
-      "java_spring_backend:java",
-      "watchlist:Wells Fargo",
-      "location-match"
-    ],
-    "score": 64,
-    "source": "workday",
-    "source_company": "Wells Fargo",
-    "title": "Senior Specialty Software Engineer - Java, E-Trading",
-    "url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Hyderabad-India/Senior-Specialty-Software-Engineer---Java--E-Trading_R-564518-1"
+    "score": 68,
+    "source": "greenhouse",
+    "source_company": "Stripe",
+    "title": "Corporate Accounting Analyst (Bangalore)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8273713"
   }
 ]
