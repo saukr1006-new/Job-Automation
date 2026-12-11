@@ -1,65 +1,23 @@
 [
   {
-    "company": "Stripe",
-    "description_preview": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies from the world\u2019s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our...",
-    "experience_requirements": [
-      {
-        "max": null,
-        "min": 3,
-        "text": "apply. the preferred qualifications are a bonus, not a requirement. minimum requirements 3+ years of professional software-development experience, including meaningful experience building"
-      }
-    ],
-    "id": "7cca34e8c00ec367e4fcced8",
-    "location": "Seattle, WA; San Francisco, CA; New York City, NY",
-    "penalties": [
-      "non_target_location"
-    ],
-    "posted_at": "",
-    "reasons": [
-      "experience-fit:3+ years",
-      "java_spring_backend:java",
-      "distributed_systems:scalable",
-      "observability_cloud:observability",
-      "payments_fintech:payments, fintech",
-      "watchlist:Stripe"
-    ],
-    "score": 69,
-    "source": "greenhouse",
-    "source_company": "Stripe",
-    "title": "Android Engineer, Identity",
-    "url": "https://stripe.com/jobs/search?gh_jid=8311069"
-  },
-  {
-    "company": "Stripe",
-    "description_preview": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world's largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our...",
-    "experience_requirements": [
-      {
-        "max": 6,
-        "min": 4,
-        "text": "counting . the ideal candidate holds a chartered accountant (ca) qualification, possesses 4\u20136 years of progressive accounting experience , and brings a modern, tech-enabled mindset\u2014specific"
-      },
-      {
-        "max": 6,
-        "min": 4,
-        "text": "ountant (ca) or equivalent professional accounting designation is mandatory . experience: 4 to 6 years of post-qualification core corporate accounting experience, with strong hands-on expertis"
-      }
-    ],
-    "id": "111703f0e8f8679912fa5bc1",
-    "location": "Bengaluru",
+    "company": "Mastercard",
+    "description_preview": "Our Purpose Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions...",
+    "experience_requirements": [],
+    "id": "747732e0ab1ddfa54079dfba",
+    "location": "Pune, India",
     "penalties": [],
-    "posted_at": "",
+    "posted_at": "Posted 4 Days Ago",
     "reasons": [
-      "experience-fit:4+ years",
-      "ai_backend:generative ai",
-      "databases:sql",
-      "payments_fintech:payments, ledger",
-      "watchlist:Stripe",
+      "distributed_systems:scalable",
+      "ai_backend:mcp",
+      "payments_fintech:payments",
+      "watchlist:Mastercard",
       "location-match"
     ],
-    "score": 68,
-    "source": "greenhouse",
-    "source_company": "Stripe",
-    "title": "Corporate Accounting Analyst (Bangalore)",
-    "url": "https://stripe.com/jobs/search?gh_jid=8273713"
+    "score": 72,
+    "source": "workday",
+    "source_company": "Mastercard",
+    "title": "Senior Software Integration Engineer(Quality Engineer)",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Integration-Engineer-Quality-Engineer-_R-287852"
   }
 ]
