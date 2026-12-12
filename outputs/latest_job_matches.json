@@ -1,23 +1,53 @@
 [
   {
-    "company": "Mastercard",
-    "description_preview": "Our Purpose Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions...",
+    "company": "Visa",
+    "description_preview": "",
     "experience_requirements": [],
-    "id": "747732e0ab1ddfa54079dfba",
-    "location": "Pune, India",
+    "id": "b1cf27d7ab2fb463b3b5ae85",
+    "location": "IN - Bengaluru, India",
     "penalties": [],
-    "posted_at": "Posted 4 Days Ago",
+    "posted_at": "Posted Yesterday",
     "reasons": [
-      "distributed_systems:scalable",
-      "ai_backend:mcp",
-      "payments_fintech:payments",
-      "watchlist:Mastercard",
+      "title:java",
+      "title:ai",
+      "java_spring_backend:java",
+      "watchlist:Visa",
       "location-match"
     ],
-    "score": 72,
+    "score": 74,
     "source": "workday",
-    "source_company": "Mastercard",
-    "title": "Senior Software Integration Engineer(Quality Engineer)",
-    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Pune-India/Senior-Software-Integration-Engineer-Quality-Engineer-_R-287852"
+    "source_company": "Visa",
+    "title": "Software Engineer - Sr. Consultant level (10+ Yrs, AI, Java/Python, RAG)",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level--10--Yrs--AI-ML--Java-Python--RAG-_REF091301W-1"
+  },
+  {
+    "company": "Databricks",
+    "description_preview": "P-1619 As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data...",
+    "experience_requirements": [
+      {
+        "max": null,
+        "min": 3,
+        "text": "ct across accounts and influence the databricks product roadmap. &nbsp; what we look for: 3+ years experience in software engineering or data platforms &amp; analytics bachelor\u2019s degree in"
+      }
+    ],
+    "id": "bb83057518ea0188c5183599",
+    "location": "Remote - India",
+    "penalties": [
+      "qa_support:customer support"
+    ],
+    "posted_at": "",
+    "reasons": [
+      "experience-fit:3+ years",
+      "java_spring_backend:java",
+      "distributed_systems:scalable",
+      "ai_backend:ai platform",
+      "watchlist:Databricks",
+      "location-match"
+    ],
+    "score": 55,
+    "source": "greenhouse",
+    "source_company": "Databricks",
+    "title": "Forward Deployed Engineer (FDE)",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002"
   }
 ]
