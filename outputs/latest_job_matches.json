@@ -1,53 +1,23 @@
 [
   {
-    "company": "Visa",
+    "company": "Mastercard",
     "description_preview": "",
     "experience_requirements": [],
-    "id": "b1cf27d7ab2fb463b3b5ae85",
-    "location": "IN - Bengaluru, India",
+    "id": "81cdc9f2bbaf3940894bcc5f",
+    "location": "Pune, India",
     "penalties": [],
-    "posted_at": "Posted Yesterday",
+    "posted_at": "Posted 30+ Days Ago",
     "reasons": [
+      "title:backend",
       "title:java",
-      "title:ai",
       "java_spring_backend:java",
-      "watchlist:Visa",
+      "watchlist:Mastercard",
       "location-match"
     ],
-    "score": 74,
+    "score": 82,
     "source": "workday",
-    "source_company": "Visa",
-    "title": "Software Engineer - Sr. Consultant level (10+ Yrs, AI, Java/Python, RAG)",
-    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level--10--Yrs--AI-ML--Java-Python--RAG-_REF091301W-1"
-  },
-  {
-    "company": "Databricks",
-    "description_preview": "P-1619 As a Forward Deployed Engineer (FDE) you will work with customers to build and productionize solutions to their data &amp; AI challenges using the Databricks platform. You will own the architecture, lead design decisions, and implement end-to-end systems spanning data...",
-    "experience_requirements": [
-      {
-        "max": null,
-        "min": 3,
-        "text": "ct across accounts and influence the databricks product roadmap. &nbsp; what we look for: 3+ years experience in software engineering or data platforms &amp; analytics bachelor\u2019s degree in"
-      }
-    ],
-    "id": "bb83057518ea0188c5183599",
-    "location": "Remote - India",
-    "penalties": [
-      "qa_support:customer support"
-    ],
-    "posted_at": "",
-    "reasons": [
-      "experience-fit:3+ years",
-      "java_spring_backend:java",
-      "distributed_systems:scalable",
-      "ai_backend:ai platform",
-      "watchlist:Databricks",
-      "location-match"
-    ],
-    "score": 55,
-    "source": "greenhouse",
-    "source_company": "Databricks",
-    "title": "Forward Deployed Engineer (FDE)",
-    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002"
+    "source_company": "Mastercard",
+    "title": "Senior Software Engineer (Java Backend Developer with experience in designing, developing, coding)",
+    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-211837"
   }
 ]
