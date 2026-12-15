@@ -1,23 +1,49 @@
 [
   {
-    "company": "Mastercard",
-    "description_preview": "",
+    "company": "Snowflake",
+    "description_preview": "At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don\u2019t just use tools; you possess an innate curiosity, treating AI as...",
     "experience_requirements": [],
-    "id": "81cdc9f2bbaf3940894bcc5f",
-    "location": "Pune, India",
+    "id": "d22928c7b08695657c662ac6",
+    "location": "TH-Thailand-Remote",
     "penalties": [],
-    "posted_at": "Posted 30+ Days Ago",
+    "posted_at": "",
     "reasons": [
-      "title:backend",
-      "title:java",
       "java_spring_backend:java",
-      "watchlist:Mastercard",
+      "distributed_systems:scalable",
+      "databases:sql",
+      "watchlist:Snowflake",
       "location-match"
     ],
-    "score": 82,
-    "source": "workday",
-    "source_company": "Mastercard",
-    "title": "Senior Software Engineer (Java Backend Developer with experience in designing, developing, coding)",
-    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Software-Engineer_R-211837"
+    "score": 86,
+    "source": "ashby",
+    "source_company": "Snowflake",
+    "title": "Activation Solution Engineer",
+    "url": "https://jobs.ashbyhq.com/snowflake/cecbcff7-3436-4553-a322-3964abe71016"
+  },
+  {
+    "company": "Tower Research Capital",
+    "description_preview": "Tower is home to some of the world\u2019s best systematic trading and engineering talent. We empower portfolio managers to build their teams and strategies independently while providing the economies of scale that come from a large, global organization.&nbsp; Engineers thrive at...",
+    "experience_requirements": [
+      {
+        "max": 5,
+        "min": 3,
+        "text": "igh performance computing industry qualifications: the ideal candidate will have at least 3-5 years of experience in the finance industry along with: software development experience as demo"
+      }
+    ],
+    "id": "a785a901772cf3ad93004b99",
+    "location": "Gurgaon",
+    "penalties": [],
+    "posted_at": "",
+    "reasons": [
+      "experience-fit:3+ years",
+      "distributed_systems:scalable",
+      "watchlist:Tower Research Capital",
+      "location-match"
+    ],
+    "score": 52,
+    "source": "greenhouse",
+    "source_company": "Tower Research Capital",
+    "title": "Low Latency Developer",
+    "url": "https://www.tower-research.com/open-positions/?gh_jid=4357723"
   }
 ]
