@@ -1,51 +1,85 @@
 [
   {
-    "company": "Rubrik",
-    "description_preview": "About Rubrik Rubrik (RBRK), the Security and AI Operations Company, leads at the intersection of data protection, cyber resilience, and enterprise AI acceleration. Rubrik Security Cloud delivers complete cyber resilience by securing, monitoring, and recovering data,...",
-    "experience_requirements": [],
-    "id": "095153b682d2b425675b96e4",
-    "location": "Remote or Hybrid (Palo Alto, New York)",
-    "penalties": [],
+    "company": "Stripe",
+    "description_preview": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies\u2014from the world\u2019s largest enterprises to the most ambitious startups\u2014use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our...",
+    "experience_requirements": [
+      {
+        "max": 6,
+        "min": 2,
+        "text": "apply. the preferred qualifications are a bonus, not a requirement. minimum requirements 2\u20136 years of industry software engineering experience (does not include internships or co-ops) stro"
+      }
+    ],
+    "id": "d14a140349446c4a691fec17",
+    "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
+    "penalties": [
+      "junior_experience:2+ years"
+    ],
     "posted_at": "",
     "reasons": [
-      "title:ai",
-      "java_spring_backend:spring",
-      "ai_backend:generative ai",
-      "watchlist:Rubrik",
-      "location-match"
+      "title:backend",
+      "title:platform",
+      "distributed_systems:scalable",
+      "observability_cloud:docker, kubernetes",
+      "payments_fintech:payments",
+      "watchlist:Stripe"
     ],
     "score": 78,
     "source": "greenhouse",
-    "source_company": "Rubrik",
-    "title": "Legal AI Extern, Spring 2027",
-    "url": "https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767"
+    "source_company": "Stripe",
+    "title": "Backend Engineer, Developer & End-user Experience Platform",
+    "url": "https://stripe.com/jobs/search?gh_jid=7292520"
   },
   {
-    "company": "Groww",
-    "description_preview": "About Groww: We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer obsession is in our DNA. Every product,...",
+    "company": "Visa",
+    "description_preview": "",
     "experience_requirements": [
       {
-        "max": null,
-        "min": 4,
-        "text": "mputer science, information technology, electronics, engineering or a related discipline. 4+ years of experience in internal audit, it audit, technology risk, information security assuranc"
+        "max": 5,
+        "min": 3,
+        "text": "sr. data engineer ( 3 - 5 years of exp in java / python / go, kafka, flink, hadoop, pyspark)"
       }
     ],
-    "id": "52af6f23f3ab10f74fde2595",
-    "location": "Bengaluru, India",
-    "penalties": [],
-    "posted_at": "",
+    "id": "a888962cbc168729bd068e33",
+    "location": "IN - Bengaluru, India",
+    "penalties": [
+      "title:data engineer"
+    ],
+    "posted_at": "Posted Yesterday",
     "reasons": [
-      "experience-fit:4+ years",
-      "distributed_systems:microservices",
-      "observability_cloud:kubernetes",
-      "payments_fintech:fintech",
-      "watchlist:Groww",
+      "experience-fit:3+ years",
+      "title:java",
+      "java_spring_backend:java",
+      "streaming_and_async:kafka",
+      "watchlist:Visa",
       "location-match"
     ],
-    "score": 72,
-    "source": "greenhouse",
-    "source_company": "Groww",
-    "title": "Senior Associate - Internal Audit",
-    "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5080412101"
+    "score": 70,
+    "source": "workday",
+    "source_company": "Visa",
+    "title": "Sr. Data Engineer ( 3 - 5 years of exp in Java / Python / Go, Kafka, Flink, Hadoop, Pyspark)",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Data-Engineer---3---5-years-of-exp-in-Java---Python---Go--Kafka--Flink--Hadoop--Pyspark-_REF090672W"
+  },
+  {
+    "company": "Visa",
+    "description_preview": "",
+    "experience_requirements": [],
+    "id": "536207770e2ada2e548cf685",
+    "location": "IN - Bengaluru, India",
+    "penalties": [
+      "title:data engineer"
+    ],
+    "posted_at": "Posted Yesterday",
+    "reasons": [
+      "title:java",
+      "java_spring_backend:java",
+      "streaming_and_async:kafka",
+      "watchlist:Visa",
+      "location-match"
+    ],
+    "score": 62,
+    "source": "workday",
+    "source_company": "Visa",
+    "title": "Data Engineer (06 months - 24 months experience in Java / Python / Go, Kafka, Flink, Hadoop)",
+    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Data-Engineer--06-months---24-months-experience-in-Java---Python---Go--Kafka--Flink--Hadoop-_REF090671W"
   }
 ]
