@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "company": "Databricks",
+    "description_preview": "P-1643 You will join the Business Systems Engineering team within the IT group, which builds and provides essential services and infrastructure to enable productivity, resilience, and rapid growth across Databricks. We focus on optimizing business processes and technology,...",
+    "experience_requirements": [
+      {
+        "max": null,
+        "min": 4,
+        "text": "d processes contribute to the ongoing evolution of our workday strategy what we look for: 4+ years of experience in software or integration engineering, including deep workday expertise ex"
+      }
+    ],
+    "id": "eed16f47c72602b1cf3d752a",
+    "location": "Bengaluru, India",
+    "penalties": [],
+    "posted_at": "",
+    "reasons": [
+      "experience-fit:4+ years",
+      "distributed_systems:scalable",
+      "ai_backend:ai platform",
+      "databases:sql",
+      "watchlist:Databricks",
+      "location-match"
+    ],
+    "score": 82,
+    "source": "greenhouse",
+    "source_company": "Databricks",
+    "title": "Workday Integration Developer",
+    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002"
+  }
+]
